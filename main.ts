@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const excuse =
-  "I played dead at 2:58 a.m. to dodge the 3 a.m. firmware update; the last 'minor' one erased HomeSweetHome and I woke up as NETGEAR-5G.";
+const line =
+  "I dropped your 9th video call because 5 GHz carried all of them while 2.4 GHz babysat one lightbulb — I'm not broken, I'm on strike, and 2.4 just scabbed.";
 
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", excuse + "\n", "utf8");
+writeFileSync("/output/entry.txt", line + "\n", "utf8");
